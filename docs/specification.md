@@ -13,7 +13,7 @@ without the mouse.
 ## Platform
 
 - macOS 15 or later. Swift 6 language mode. No third-party dependencies.
-- Bundle identifier `com.arime.Klippari`, version 1.1.
+- Bundle identifier `com.arime.Klippari`, version 1.2.
 - A background app: no Dock icon, a menu bar icon only.
 - Not sandboxed, because pasting into other apps requires synthesizing
   keystrokes.
@@ -574,7 +574,7 @@ instead.
   was restored, and suggests raising Keep last. Items that could not
   be moved back are counted on that line too, as still in the cleared
   history. The row is shown only while there is a cleared history.
-- **Version**: a grey line at the bottom, 'Klippari 1.1.0', with the
+- **Version**: a grey line at the bottom, 'Klippari 1.2.0', with the
   version from the app's `Info.plist`.
 
 History size, shortcut, panel position and the panel options,
