@@ -513,7 +513,8 @@ instead.
   notice 'Copied. Klippari needs Accessibility to paste directly.'
   followed by the link 'Open Accessibility Settings', and the system
   permission prompt is shown once per install. Clicking anywhere on the
-  notice opens System Settings › Privacy & Security › Accessibility.
+  notice opens System Settings › Privacy & Security › Accessibility,
+  which macOS 27 calls Device Control and Data Access.
 
 ## Menu bar
 

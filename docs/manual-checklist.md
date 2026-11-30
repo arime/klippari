@@ -130,7 +130,8 @@ Expected behaviour is defined in `specification.md`.
 - [ ] Without the Accessibility permission, Return copies the item and
       the panel shows the notice; the system prompt appears once and
       does not hide the notice. Clicking the notice opens System
-      Settings at Privacy & Security › Accessibility.
+      Settings at Privacy & Security › Accessibility (Device Control
+      and Data Access on macOS 27).
 - [ ] With the permission, Return pastes into a text editor, a browser
       field and a terminal.
 - [ ] Shift+Return pastes styled text as plain; an image pastes as-is.
@@ -206,6 +207,10 @@ Expected behaviour is defined in `specification.md`.
       history without a prompt.
 - [ ] A Mac that ran a dev-signed build first prompts once on moving
       to the release; Always Allow opens the history.
+- [ ] On that move, the Accessibility switch still shows as on but
+      pasting says Klippari needs Accessibility. Removing Klippari
+      from the list and adding it again makes the next paste work,
+      without a relaunch.
 - [ ] Deny on the keychain prompt at launch: the menu says history
       isn't being saved, and Try Again, then Always Allow, opens the
       saved history with this run's copies in it.

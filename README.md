@@ -43,7 +43,8 @@ Requires macOS 15 or later, on Apple silicon or Intel.
    Always run it from there: the Accessibility permission and the login
    item are tied to that copy.
 4. Allow Klippari in System Settings › Privacy & Security ›
-   Accessibility so it can paste into other apps.
+   Accessibility (called Device Control and Data Access on macOS 27)
+   so it can paste into other apps.
 
 ## Keys
 
@@ -152,6 +153,12 @@ Use the same identity for every build; with a different one, macOS
 treats the build as a new app and asks for the Accessibility permission
 again. Pass `--no-install` to only build into `build/`.
 
+Installing a release over a build signed this way is such a change.
+The switch for Klippari in the Accessibility list still shows as on,
+but it belongs to the old signature, so the panel says Klippari needs
+Accessibility. Select Klippari in the list, remove it with −, and add
+`/Applications/Klippari.app` again with +.
+
 Run the unit tests with:
 
 ```bash
@@ -188,13 +195,13 @@ gh release create v1.1.0 build/Klippari-1.1.0.dmg --title 'Klippari 1.1.0'
 ## Permissions
 
 - **Accessibility** (System Settings › Privacy & Security ›
-  Accessibility). Needed to paste into other apps. Without it, Return
-  still puts the item on the clipboard and the panel says what to
-  grant. With Position on in Settings, it is also used to find the text
-  field being typed in. Electron apps, such as Slack or Discord, show
-  their fields only while an assistive tool such as VoiceOver is
-  running. Klippari does not switch that on, so in them the panel
-  opens at the pointer.
+  Accessibility; Device Control and Data Access on macOS 27). Needed
+  to paste into other apps. Without it, Return still puts the item on
+  the clipboard and the panel says what to grant. With Position on in
+  Settings, it is also used to find the text field being typed in.
+  Electron apps, such as Slack or Discord, show their fields only
+  while an assistive tool such as VoiceOver is running. Klippari does
+  not switch that on, so in them the panel opens at the pointer.
 
 Reading the clipboard in the background needs no permission.
 
